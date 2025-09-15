@@ -1,0 +1,59 @@
+/--------------------------------------------------------------------------\
+-> Project      : ADDRESS BOOK MANAGEMENT SYSTEM.
+-> File         : contact.c / contact.h / main.c / data.txt / color.h
+-> Name         : B.JAYASURYA
+-> ROLL NO      : 25017_167
+-> Date         : 30-Aug-2025.
+
+-> Description  :
+->    This project is a console-based Address Book Management System.
+
+->    implemented in C. It allows users to efficiently manage contact.
+
+->    information including Name, Mobile Number, and Mail ID. The system is designed to be simple,
+    user-friendly, and robust with proper user input.
+
+->    validation and persistent File storage.
+
+->    Main functionalities include:
+
+        -> Adding new contacts: Users can add multiple contacts at a time, with automatic validation to ensure
+            correct format and uniqueness.
+
+        -> Listing contacts: Display all stored contacts in a well-formatted table for easy readability.
+
+    -> Searching contacts: Search by Name, Mobile Number, or Mail ID with case-insensitive matching.
+        Handles multiple results and allows user selection.
+
+    -> Editing contacts: Update any individual field or all fields of a contact. Ensures input validation after editing.
+
+    -> Deleting contacts: Remove contacts from the address book with confirmation to avoid accidental deletions.
+
+    -> Saving contacts: Automatically or manually save contacts to a file (data.txt) for persistent storage,
+    allowing data retrieval on program restart.
+
+    Input validation:
+
+    -> Name: Only alphabets and spaces are allowed. First character must be an alphabet.
+
+    -> Mobile Number: Must be exactly 10 digits, contain only numbers,and be unique.
+
+    -> Mail ID: Must follow standard email format with one '@', valid local and domain parts, and uniqueness ensured.
+
+Features     :
+
+    -> Interactive menu-driven interface for easy use.
+
+    -> Alphabetical sorting of contacts by Name for organized display.
+
+    -> Handles multiple search results and allows selection of correct contact for editing or deleting.
+
+    -> Supports up to 100 contacts with persistent file storage.
+
+    -> Detailed success and error messages for user guidance.
+
+Usage Notes :
+
+    -> Ensure the data file (contacts.txt) exists in the same directory or the program will start with an empty address book.
+    -> Use valid and unique data to avoid errors or duplicates.
+    -> Menu options guide the user through all available operations.
